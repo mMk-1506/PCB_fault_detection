@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments & local binaries
+venv/
+.venv/
+env/
+bin/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# System files
+.DS_Store
+
+# Logs
+*.log
+
+# Generated videos
+*.avi
+*.mp4
+
+# Ignore generated training outputs by default
+runs/**
+
+
+# Preserve trained model and training metrics
+!runs/detect/
+runs/detect/**
+!runs/detect/train2/
+runs/detect/train2/**
+!runs/detect/train2/weights/
+runs/detect/train2/weights/**
+!runs/detect/train2/weights/best.pt
+!runs/detect/train2/weights/last.pt
+!runs/detect/train2/results.csv
