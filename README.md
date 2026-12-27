@@ -19,8 +19,7 @@ AI/ML-based PCB defect detection using custom-trained YOLOv8.
 
 ## Installation
 
-Clone:
-git clone https://github.com/suryahn/PCB-Fault-Detection.git
+Clone the repo
 
 Install:
 pip install -r requirements.txt
